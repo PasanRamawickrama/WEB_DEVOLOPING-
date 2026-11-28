@@ -1,0 +1,115 @@
+*{box-sizing:boedr-box;
+margin:0px;
+padding:0px;
+transition:background 0.3s, color 0.3s;
+}
+body{
+	background-color:white;
+	color:#333;
+	font-family: Arial, sans-serif;
+}
+header {
+    background-color: #0077cc;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+li{
+		display:inline;
+}
+.nav-bar a:hover{
+	color:yellow;
+}
+ul{
+	list-style:none;	
+}
+#mode{
+	padding:5px;
+	border:1px;
+	border-radius:5px;
+}
+.hero{
+	background:#0096FF;
+	color:white;
+	padding:50px;
+	justify-content:center;
+	text-align:center;
+}
+
+
+//
+
+.cards{
+	text-align:center;
+	padding:40px 5%;
+}
+
+.cards h2{
+	margin-bottom:20px;
+}
+
+.card-grid{
+	display:grid;
+	grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+	gap:20px;
+}
+.card{
+	background:white;
+	padding:20px;
+	border-radius:8px;
+	box-shadow:0 4px 6px black;
+}
+.form{
+	max-width:500px;
+	margin:0 auto 50px auto;
+	padding:0 20px;
+	text-align:center;
+}
+.form h2{
+	margin-top:20px;
+}
+form{
+	display:flex;
+	flex-direction:column;
+	gap:12px;
+}
+form input,form select,form button{
+	padding:12px;
+	border:1px solid #ccc;
+	border-radius:4px;
+	font-size:1rem;
+}
+#register{
+	background:#0077cc;
+	color:white;
+	border:none;
+	cursor:pointer;
+	font-weight:bold;
+}
+
+/*dark mode*/
+body.dark-theme{
+	background:black;
+	color:white;
+}
+body.dark-theme.card,
+body.dark-theme.participants li{
+	background-color:#222;
+	color:white;
+}
+
+body.dark-theme form input,
+body.dark-theme form select{
+	background:#333;
+	color:white;
+	border:1px solid #555;
+}

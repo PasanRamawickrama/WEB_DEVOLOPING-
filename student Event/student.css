@@ -1,0 +1,144 @@
+/* මූලික සැකසුම් (Reset & Fonts) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* NAVBAR STYLE */
+header {
+    background-color: #0077cc;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+#theme-toggle {
+    background: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* HERO SECTION STYLE */
+.hero {
+    background: linear-gradient(to bottom, #00aaff, #0077cc);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* GRID LAYOUT FOR EVENTS */
+.events-container {
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.events-container h2 {
+    margin-bottom: 20px;
+}
+
+/* div ගොඩක් නැතුව කාඩ් 4 ලස්සනට පෙලගස්වන්න CSS Grid භාවිතා කර ඇත */
+.events-grid {
+    display: grid;
+    /* repeat(auto-fit, minmax(...)) දැමීමෙන් screen එක කුඩා වන විට කාඩ් ටික auto පහළට හැඩගැසේ (Responsive) */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* FORM & PARTICIPANTS STYLE */
+.form-section {
+    max-width: 500px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.form-section h2 {
+    margin: 30px 0 15px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input, form select, form button {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+form button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* PARTICIPANTS LIST STYLE */
+#participants-list {
+    list-style: none;
+    text-align: left;
+}
+
+#participants-list li {
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 5px solid #0077cc;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* DARK MODE STYLES */
+/* Dark Mode එක click කළ විට body එකට මේ class එක එකතු වේ */
+body.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-theme .card, 
+body.dark-theme #participants-list li {
+    background-color: #222;
+    color: white;
+}
+
+body.dark-theme form input, 
+body.dark-theme form select {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}

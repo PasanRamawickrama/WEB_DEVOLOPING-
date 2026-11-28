@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Events</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Student Events</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Register</a>
+            <a href="#">Participants</a>
+        </nav>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Student Event Portal</h1>
+        <p>Register and participate in exciting university events.</p>
+    </section>
+
+    <section class="events-container">
+        <h2>Upcoming Events</h2>
+        <div class="events-grid">
+            <article class="card">
+                <h3>Web Development Workshop</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+            </article>
+            <article class="card">
+                <h3>Hackathon 2026</h3>
+                <p>Show your coding skills.</p>
+            </article>
+            <article class="card">
+                <h3>UI/UX Design Challenge</h3>
+                <p>Create innovative designs.</p>
+            </article>
+            <article class="card">
+                <h3>AI Seminar</h3>
+                <p>Explore latest AI technologies.</p>
+            </article>
+        </div>
+    </section>
+
+    <main class="form-section">
+        <h2>Register Now</h2>
+        <form id="reg-form">
+            <input type="text" id="name" placeholder="Enter Name" required>
+            <input type="text" id="student-id" placeholder="Enter Student ID" required>
+            <input type="email" id="email" placeholder="Enter Email" required>
+            <select id="event-select" required>
+                <option value="" disabled selected>Select Event</option>
+                <option value="Web Development Workshop">Web Development Workshop</option>
+                <option value="Hackathon 2026">Hackathon 2026</option>
+                <option value="UI/UX Design Challenge">UI/UX Design Challenge</option>
+                <option value="AI Seminar">AI Seminar</option>
+            </select>
+            <button type="submit">Register</button>
+        </form>
+
+        <h2>Registered Participants</h2>
+        <ul id="participants-list">
+            </ul>
+    </main>
+
+    <script src="student.js"></script>
+</body>
+</html>
